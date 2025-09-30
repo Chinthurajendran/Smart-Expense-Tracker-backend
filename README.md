@@ -38,5 +38,5 @@ Built using **FastAPI**, **PostgreSQL**, and **SQLAlchemy** with asynchronous su
 1. Clone the repository:
 
 ```bash
-git clone <your-backend-repo-url>
+git clone : https://github.com/Chinthurajendran/Smart-Expense-Tracker-backend
 cd backend
